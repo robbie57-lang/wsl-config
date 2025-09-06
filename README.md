@@ -1,0 +1,2 @@
+# wsl-config
+chasoftware
